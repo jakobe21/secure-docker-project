@@ -1,0 +1,10 @@
+.git
+.github
+Dockerfile
+README.md
+*.log
+.env
+__pycache__
+*.pyc
+.gitignore
+*.md
